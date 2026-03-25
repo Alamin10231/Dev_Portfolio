@@ -1,0 +1,175 @@
+{
+  "basics": {
+    "name": "Md Alamin",
+    "label": "Full-Stack MERN Developer",
+    "subLabel": "3+ years building scalable, high-performance web apps with modern frontend and backend technologies",
+    "email": "alamin3636md@gmail.com",
+    "phone": "+880-1600-224052",
+    "location": "Dhaka, Bangladesh",
+    "summary": "Full-Stack MERN Developer with 3+ years of experience designing and building scalable, high-performance web applications. Proficient in React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB. Passionate about clean architecture, performance optimization, and reusable UI components. Currently driving full-stack feature development at a fast-growing AI startup while pursuing a B.Sc. in Computer Engineering.",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/md-alamin-hossain-56579520a"
+      },
+      { "label": "GitHub", "url": "https://github.com/Alamin10231" },
+      { "label": "Portfolio", "url": "#" }
+    ]
+  },
+  "topSkills": ["React.js", "Next.js", "TypeScript", "Node.js", "MongoDB"],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "React.js",
+        "Next.js",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Material UI",
+        "ShadCN UI",
+        "Hero UI",
+        "Responsive Design"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "REST API Design",
+        "WebSocket",
+        "Google APIs",
+        "Firebase Authentication"
+      ]
+    },
+    {
+      "category": "State & Data",
+      "items": [
+        "Redux Toolkit",
+        "Context API",
+        "TanStack Query",
+        "MongoDB",
+        "Firebase Firestore"
+      ]
+    },
+    {
+      "category": "Tools & Concepts",
+      "items": [
+        "Git",
+        "GitHub",
+        "Figma",
+        "VS Code",
+        "Vercel",
+        "Netlify",
+        "AWS (learning)",
+        "Docker (learning)",
+        "Microservices Architecture",
+        "Agile/Scrum",
+        "MVC Pattern",
+        "CI/CD",
+        "Performance Optimization"
+      ]
+    }
+  ],
+  "currentlyLearning": [
+    "Advanced Backend Architecture",
+    "Microservices",
+    "Cloud Computing (AWS)",
+    "Containerization (Docker)"
+  ],
+  "goals": "Active open-source contributor and lifelong learner focused on building impactful, production-grade products.",
+  "experience": [
+    {
+      "company": "Joint Venture AI Company",
+      "role": "Junior Frontend Developer",
+      "location": "Mohakhali, Dhaka, Bangladesh",
+      "dates": "August 2024 - Present",
+      "bullets": [
+        "Developed scalable POS frontend using React.js and Tailwind CSS with modular, component-driven architecture.",
+        "Improved application performance via lazy loading, memoization, and code splitting techniques.",
+        "Managed global state using Redux Toolkit and Context API across complex multi-feature modules.",
+        "Integrated secure REST APIs for real-time sales and inventory processing in a production environment.",
+        "Collaborated closely with UI/UX designers to translate wireframes into pixel-perfect, accessible interfaces."
+      ]
+    },
+    {
+      "company": "CodexDevware",
+      "role": "Frontend Developer Intern",
+      "location": "Remote",
+      "dates": "May 2024 - July 2024",
+      "bullets": [
+        "Converted Figma designs into fully responsive, pixel-perfect web interfaces using React.js and Tailwind CSS.",
+        "Built dashboards for sales and inventory management with dynamic data visualization components.",
+        "Integrated REST APIs for real-time transaction handling and live data updates across multiple views."
+      ]
+    },
+    {
+      "company": "Self-Employed",
+      "role": "Frontend Developer",
+      "location": "Remote",
+      "dates": "2021 - 2024",
+      "bullets": [
+        "Built and delivered 10+ responsive web applications using React.js, Next.js, Tailwind CSS, and Bootstrap.",
+        "Optimized front-end performance with lazy loading, code splitting, and Redux state management.",
+        "Deployed projects on Vercel and Netlify with CI/CD workflows ensuring zero-downtime releases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "CleanupSoftware",
+      "image": "/images/cleanup.jpg",
+      "stack": ["React.js", "TypeScript", "Redux Toolkit"],
+      "repo": "https://github.com/Alamin10231",
+      "live": "#",
+      "highlights": [
+        "Built interactive dashboards with reusable components, dynamic UI updates, and REST API integration.",
+        "Designed automation panels that streamlined workflow management and improved operational efficiency."
+      ]
+    },
+    {
+      "name": "Global Creole Society",
+      "image": "/images/global.png",
+      "stack": ["React.js", "WebSocket", "Redux Toolkit"],
+      "repo": "https://github.com/Alamin10231",
+      "live": "#",
+      "highlights": [
+        "Developed dynamic UI with real-time updates using WebSocket for a live community platform.",
+        "Designed fully responsive and accessible layouts ensuring consistent cross-device experience."
+      ]
+    },
+    {
+      "name": "FmSolve",
+      "image": "/images/fmsolve.jpg",
+      "stack": ["React.js", "TypeScript", "TanStack Query"],
+      "repo": "https://github.com/Alamin10231",
+      "live": "#",
+      "highlights": [
+        "Built AI-powered frontend with modular, reusable UI components and clean scalable architecture.",
+        "Implemented efficient data fetching and background synchronization using TanStack Query for optimal UX."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Green University of Bangladesh",
+      "degree": "Bachelor of Science in Computer Science & Engineering (B.Sc.)",
+      "location": "Dhaka, Bangladesh",
+      "dates": "February 2022 - Present",
+      "coursework": [
+        "Data Structures & Algorithms",
+        "Operating Systems",
+        "Computer Networks",
+        "Database Management Systems",
+        "Software Engineering"
+      ]
+    }
+  ],
+  "extra": [
+    "Let’s Connect!",
+    "I’m open to collaborations, job opportunities, and tech discussions. Feel free to reach out!"
+  ]
+}
